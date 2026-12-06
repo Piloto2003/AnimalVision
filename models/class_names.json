@@ -1,0 +1,33 @@
+{
+  "class_names": [
+    "bat",
+    "hedgehog",
+    "lizard",
+    "lynx",
+    "penguin",
+    "raccoon",
+    "toad"
+  ],
+  "image_size": [
+    224,
+    224
+  ],
+  "pixel_range": [
+    0,
+    255
+  ],
+  "preprocessing": "EXIF transpose, RGB, bilinear resize; model rescales to [-1,1]",
+  "architecture": "MobileNetV2 ImageNet frozen + GlobalAveragePooling2D + Dense + Dropout + Softmax",
+  "selected_method": "Grid Search",
+  "hyperparameters": {
+    "dense_units": 256,
+    "dropout": 0.5,
+    "learning_rate": 0.001,
+    "batch_size": 16
+  },
+  "training_percent": 100,
+  "validation_f1": 1.0,
+  "seed": 42,
+  "quick": false,
+  "tensorflow_version": "2.21.0"
+}
